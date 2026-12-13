@@ -1,36 +1,33 @@
-# Duel referral code: MOON100 (as of November 2026)
+# MOON100 for Duel: instant rakeback and 100% RTP Originals
 
-**The Duel referral code is MOON100.** On the Duel Register form, tick "Referral code (optional)" and type MOON100 before you create the account.
+Use **MOON100** as your Duel referral code and you get 50% instant rakeback on slots and 100% RTP on Duel Originals.
 
-![Duel Register form with the referral code box ticked and MOON100 entered](signup-field.png)
+| Code | Offer | Where to enter | Updated |
+|---|---|---|---|
+| MOON100 | 50% instant rakeback on slots, 100% RTP on Originals | Duel Register page, referral code checkbox | December 2026 |
 
-## Where is the code box on Duel?
+## Walkthrough
 
-It sits at the bottom of the Register form and stays hidden until you tick the "Referral code (optional)" checkbox. Once it opens, the text field appears right below.
+1. Go to the Duel sign-up page.
+2. Below the password line, tick "Referral code (optional)".
+3. Enter `MOON100` in the box that appears.
+4. Finish with Create Account.
 
-## How do I register with MOON100?
+## Reading the offer
 
-1. Open the Duel Register form.
-2. Enter your username, email and password.
-3. Tick "Referral code (optional)".
-4. Type `MOON100`, all capitals, no spaces.
-5. Read whatever offer details Duel shows, then create the account.
+Rakeback is money returned from the house edge while you play. On slots Duel pays it instantly. Originals are Duel's own in-house games, and they run at a 100% return-to-player setting.
 
-## What does MOON100 give me?
+## Handy facts
 
-Duel decides what, if anything, a referral unlocks, and its own site shows the current terms. We don't list amounts here because they can change.
+- The code is MOON followed by one, zero, zero.
+- The invite link duel.com/r/MOON100 carries the same code.
+- You only need the code once, at registration.
 
-## Common slip-ups
+## Questions
 
-- Creating the account first and looking for the field afterwards.
-- Typing MOON1OO with a letter O.
-- Forgetting to tick the checkbox, so the field never appears.
+**When do I enter it?** Once, at registration.
 
-## FAQ
-
-**Can I add it after signing up?** Ask Duel support before you deposit. Whether it can still be attached is their call.
-
-**Bonus code, promo code or referral code?** Searchers use all three. On Duel the box is labelled referral code.
+**Is it only for crypto players?** Duel supports crypto deposits, and the code is entered the same way whatever you deposit.
 
 ---
-*18+ only. Gamble responsibly and check that online gambling is legal where you live. Disclosure: MOON100 is our referral code and we may be rewarded when it is used.*
+*18+ only. Gamble responsibly and check local rules. Disclosure: MOON100 is our referral code and we may be rewarded when it is used.*
